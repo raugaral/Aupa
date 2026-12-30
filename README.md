@@ -3,7 +3,18 @@
 Friendly desktop reminders to drink, stand up, stretch and rest your eyes, for
 macOS and Windows. In English, Spanish and German.
 
-## Run it
+## Install it
+
+Get the latest version from the
+[releases](https://github.com/raugaral/Aupa/releases/latest). It is not signed
+yet, so the first time the system asks whether you trust it:
+
+- **macOS 12 or later:** open the `.dmg` and drag Aupa to Applications. Open it, then go
+  to System Settings → Privacy & Security and choose *Open Anyway*.
+- **Windows 10 or 11:** open the setup file. If Windows protects your PC, choose
+  *More info* → *Run anyway*.
+
+## Run it from the code
 
 The Flutter version is pinned with [FVM](https://fvm.app).
 
@@ -51,8 +62,12 @@ texts run `fvm flutter gen-l10n`. The icons are drawn by
 
 - Staying quiet during calls (camera or microphone in use), while sharing the
   screen, and in the system's focus mode.
-- Windows has the code but has not been built or tried.
 - Signing, notarising and automatic updates.
+
+## Releases
+
+Raise `version` in `pubspec.yaml` and push a tag such as `v0.1.0`. GitHub tests
+the app on macOS and Windows, builds the installers and makes a draft release.
 
 ## Licence
 

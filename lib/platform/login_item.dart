@@ -22,7 +22,11 @@ class LoginItem {
 
   bool _with(bool Function(LaunchAtLogin) use) {
     if (!isSupported) return false;
-    final item = LaunchAtLogin.create();
+    // Windows shows this name in its list of startup apps, and the uninstaller
+    // removes it. macOS only knows the app itself.
+    final item = Platform.isWindows
+        ? LaunchAtLogin.createWithId('Aupa')
+        : LaunchAtLogin.create();
     if (item == null) return false;
     try {
       if (Platform.isWindows) {
