@@ -213,7 +213,7 @@ abstract class L10n {
   /// No description provided for @headStandIn.
   ///
   /// In en, this message translates to:
-  /// **'Stand up in {minutes} min'**
+  /// **'Stand up in {minutes} min'**
   String headStandIn(int minutes);
 
   /// No description provided for @headStandNow.
@@ -225,7 +225,7 @@ abstract class L10n {
   /// No description provided for @headSitIn.
   ///
   /// In en, this message translates to:
-  /// **'Stay standing for {minutes} min'**
+  /// **'Stay standing for {minutes} min'**
   String headSitIn(int minutes);
 
   /// No description provided for @headSitNow.
@@ -237,7 +237,7 @@ abstract class L10n {
   /// No description provided for @headWalkIn.
   ///
   /// In en, this message translates to:
-  /// **'Take a walk in {minutes} min'**
+  /// **'Take a walk in {minutes} min'**
   String headWalkIn(int minutes);
 
   /// No description provided for @headWalkNow.

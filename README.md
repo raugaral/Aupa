@@ -3,6 +3,16 @@
 Friendly desktop reminders to drink, stand up, stretch and rest your eyes, for
 macOS and Windows. In English, Spanish and German.
 
+![The Today screen: when to stand up next, what you have done so far, and your day drawn at desk height](docs/today.png)
+
+| Choose what to be reminded of, and how | Rest your eyes for 20 seconds |
+| --- | --- |
+| ![The Reminders screen, with how often each one comes and how it shows](docs/reminders.png) | ![The full-screen eye break, counting down](docs/eye-break.png) |
+
+| A card that never takes the keyboard | Everything at hand next to the clock |
+| --- | --- |
+| ![A small card that says it is time to stand up](docs/card.png) | <img src="docs/panel.png" width="320" alt="The tray panel, with the next reminders and quick actions"> |
+
 ## Install it
 
 Get the latest version from the
@@ -55,8 +65,9 @@ AUPA_SHOTS=/tmp/shots fvm flutter test test/ui   # saves a picture of every scre
 
 After changing the tables run `fvm dart run build_runner build`, and raise
 `schemaVersion` with a migration once the app has users. After changing the
-texts run `fvm flutter gen-l10n`. The icons are drawn by
-`fvm flutter test tool/make_icons_test.dart`.
+texts run `fvm flutter gen-l10n`. The icons and the pictures above are drawn by
+`tool/make_icons_test.dart` and `tool/make_screenshots_test.dart`; run them with
+`fvm flutter test`.
 
 ## Not done yet
 

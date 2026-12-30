@@ -74,7 +74,7 @@ class L10nEs extends L10n {
 
   @override
   String headStandIn(int minutes) {
-    return 'Ponte de pie en $minutes min';
+    return 'Ponte de pie en $minutes min';
   }
 
   @override
@@ -82,7 +82,7 @@ class L10nEs extends L10n {
 
   @override
   String headSitIn(int minutes) {
-    return 'Aguanta de pie $minutes min';
+    return 'Aguanta de pie $minutes min';
   }
 
   @override
@@ -90,7 +90,7 @@ class L10nEs extends L10n {
 
   @override
   String headWalkIn(int minutes) {
-    return 'Date un paseo en $minutes min';
+    return 'Date un paseo en $minutes min';
   }
 
   @override

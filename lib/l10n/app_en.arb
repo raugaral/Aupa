@@ -43,7 +43,7 @@
   "noteStretch": "Neck, shoulders and wrists",
   "notePosture": "Back supported, shoulders loose",
   "noteCustom": "Your own reminder",
-  "headStandIn": "Stand up in {minutes} min",
+  "headStandIn": "Stand up in {minutes} min",
   "@headStandIn": {
     "placeholders": {
       "minutes": {
@@ -52,7 +52,7 @@
     }
   },
   "headStandNow": "Time to stand up",
-  "headSitIn": "Stay standing for {minutes} min",
+  "headSitIn": "Stay standing for {minutes} min",
   "@headSitIn": {
     "placeholders": {
       "minutes": {
@@ -61,7 +61,7 @@
     }
   },
   "headSitNow": "Time to sit down",
-  "headWalkIn": "Take a walk in {minutes} min",
+  "headWalkIn": "Take a walk in {minutes} min",
   "@headWalkIn": {
     "placeholders": {
       "minutes": {
