@@ -1,0 +1,18 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-raw-types: true
+  exclude:
+    - build/**
+    - windows/**
+    - macos/**
+    - "**/*.g.dart"
+    - lib/l10n/app_localizations*.dart
+
+linter:
+  rules:
+    - unawaited_futures
+    - prefer_final_locals
+    - directives_ordering

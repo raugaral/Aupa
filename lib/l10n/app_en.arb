@@ -1,0 +1,341 @@
+{
+  "@@locale": "en",
+  "appName": "Aupa",
+  "today": "Today",
+  "reminders": "Reminders",
+  "muteHour": "Mute for 1 hour",
+  "unmute": "Resume reminders",
+  "mutedUntil": "Muted until {time}",
+  "@mutedUntil": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "kindStand": "Stand up",
+  "kindWalk": "Get up and walk",
+  "kindEyes": "Rest your eyes",
+  "kindWater": "Drink water",
+  "kindStretch": "Stretch",
+  "kindPosture": "Check your posture",
+  "noteStand": "{minutes} min standing, desk at {cm} cm",
+  "@noteStand": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      },
+      "cm": {
+        "type": "int"
+      }
+    }
+  },
+  "noteWalk": "A 2-minute walk",
+  "noteEyes": "20 s looking 6 metres away",
+  "noteWater": "{goal} glasses a day",
+  "@noteWater": {
+    "placeholders": {
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "noteStretch": "Neck, shoulders and wrists",
+  "notePosture": "Back supported, shoulders loose",
+  "noteCustom": "Your own reminder",
+  "headStandIn": "Stand up in {minutes} min",
+  "@headStandIn": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "headStandNow": "Time to stand up",
+  "headSitIn": "Stay standing for {minutes} min",
+  "@headSitIn": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "headSitNow": "Time to sit down",
+  "headWalkIn": "Take a walk in {minutes} min",
+  "@headWalkIn": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "headWalkNow": "Time for a short walk",
+  "headOffHours": "You are done for now",
+  "headMuted": "Quiet for a while",
+  "headStandOff": "Standing reminder is off",
+  "bodyStand": "Raise the desk to {cm} cm. Half the point is just changing position.",
+  "@bodyStand": {
+    "placeholders": {
+      "cm": {
+        "type": "int"
+      }
+    }
+  },
+  "bodySit": "Share your weight between both legs. I will tell you when to sit.",
+  "bodyWalk": "To the window, to get water, or once around the room.",
+  "bodyOffHours": "Reminders start again at {time}.",
+  "@bodyOffHours": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "bodyStandOff": "Turn it on in Reminders to alternate between sitting and standing.",
+  "statusSitting": "In the chair since {time}, desk at {cm} cm",
+  "@statusSitting": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "cm": {
+        "type": "int"
+      }
+    }
+  },
+  "statusStanding": "Standing since {time}, desk at {cm} cm",
+  "@statusStanding": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "cm": {
+        "type": "int"
+      }
+    }
+  },
+  "statusFixed": "Fixed desk",
+  "actStanding": "I am standing",
+  "actSitting": "I sat down",
+  "actWalked": "I had a walk",
+  "actSnooze": "In 5 min",
+  "actSkip": "Skip",
+  "actDone": "Done",
+  "soFar": "So far today",
+  "water": "Water",
+  "eyes": "Eyes",
+  "stretching": "Stretching",
+  "standingLabel": "Standing",
+  "sittingLabel": "In the chair",
+  "walks": "Walks",
+  "plannedLabel": "Planned",
+  "deskLabel": "Desk",
+  "glassesOf": "{count} of {goal} glasses",
+  "@glassesOf": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "eyeBreaks": "{count, plural, =0{No breaks yet} =1{1 break of 20 s} other{{count} breaks of 20 s}}",
+  "@eyeBreaks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "timesCount": "{count, plural, =0{Not yet} =1{Once} other{{count} times}}",
+  "@timesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addGlass": "Add a glass",
+  "restNow": "Rest now",
+  "stretched": "I stretched",
+  "durationMin": "{minutes} min",
+  "@durationMin": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "durationHourMin": "{hours} h {minutes} min",
+  "@durationHourMin": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "dayTitle": "Your day at desk height",
+  "dayLineLabel": "Standing for {duration} today",
+  "@dayLineLabel": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "remindTitle": "What I remind you of",
+  "addReminder": "Add reminder",
+  "newReminder": "New reminder",
+  "reminderName": "What should I remind you of?",
+  "cancel": "Cancel",
+  "add": "Add",
+  "delete": "Delete {name}",
+  "@delete": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "everyMinutes": "Every {minutes} min",
+  "@everyMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "frequencyOf": "How often: {name}",
+  "@frequencyOf": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "levelIcon": "Icon",
+  "levelCard": "Card",
+  "levelScreen": "Screen",
+  "levelHelp": "Icon only changes the menu bar or tray icon. Card appears in a corner and never takes the keyboard. Screen covers the display until you finish or skip.",
+  "whenTitle": "When I leave you alone",
+  "whenAway": "When I am already away from the computer",
+  "workHours": "Working hours",
+  "from": "From",
+  "to": "To",
+  "workDays": "Working days",
+  "generalTitle": "General",
+  "language": "Language",
+  "systemLanguage": "System language",
+  "launchAtLogin": "Open when I log in",
+  "deskTitle": "Your desk",
+  "welcomeTitle": "Work without forgetting yourself",
+  "welcomeBody": "Aupa reminds you to drink, move, stretch and rest your eyes, and stays out of the way the rest of the time.",
+  "deskQuestion": "What is your desk like?",
+  "deskAdjustable": "Height-adjustable",
+  "deskAdjustableNote": "I tell you when to raise and lower it",
+  "deskFixed": "Fixed",
+  "deskFixedNote": "I suggest a 2-minute walk instead",
+  "sittingHeight": "Sitting height (cm)",
+  "standingHeight": "Standing height (cm)",
+  "heightRange": "55 to 135",
+  "habitsQuestion": "What should I remind you of?",
+  "changeLater": "You can change how often and how loudly at any time.",
+  "start": "Start the day",
+  "eyeTitle": "Look at something 6 metres away",
+  "eyeBody": "A window or the far end of the room will do. Blink slowly and let your eyes relax.",
+  "eyeDoneTitle": "Done, eyes rested",
+  "seconds": "seconds",
+  "secondsLeft": "{count} seconds left",
+  "@secondsLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backToWork": "Back to work",
+  "noticeStandBody": "You have been in the chair for {minutes} min. Raise the desk to {cm} cm.",
+  "@noticeStandBody": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      },
+      "cm": {
+        "type": "int"
+      }
+    }
+  },
+  "noticeSitBody": "You have been standing for {minutes} min. Lower the desk to {cm} cm.",
+  "@noticeSitBody": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      },
+      "cm": {
+        "type": "int"
+      }
+    }
+  },
+  "noticeWaterTitle": "Time for some water",
+  "noticeWaterBody": "{count} of {goal} glasses so far.",
+  "@noticeWaterBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "noticeStretchTitle": "Time to stretch",
+  "noticeStretchBody": "Roll your shoulders, tilt your neck to each side and open your hands.",
+  "noticePostureTitle": "How is your posture?",
+  "noticeEyesTitle": "Rest your eyes",
+  "nextUp": "Next, in {minutes} min",
+  "@nextUp": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "nextNow": "Now",
+  "nothingNext": "Nothing coming up",
+  "inMinutes": "in {minutes} min",
+  "@inMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "addGlassCount": "Add a glass ({count}/{goal})",
+  "@addGlassCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "openApp": "Open Aupa",
+  "quit": "Quit Aupa",
+  "closePanel": "Close",
+  "durationHour": "{hours} h",
+  "@durationHour": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "headNoMoreToday": "No more changes today"
+}
