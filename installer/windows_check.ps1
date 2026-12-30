@@ -4,6 +4,7 @@ param([string]$Setup, [string]$Pictures)
 $ErrorActionPreference = 'Stop'
 New-Item -ItemType Directory -Force $Pictures | Out-Null
 Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+Add-Type -Namespace Native -Name User32 -MemberDefinition '[DllImport("user32.dll")] public static extern bool PostMessage(IntPtr window, uint message, IntPtr w, IntPtr l);'
 $failed = 0
 
 function Picture($name) {
@@ -35,10 +36,14 @@ Picture 'opened'
 Check 'opening it again does not start a second copy' ((Aupa).Count -eq 1)
 Check 'opening it again shows the window' ((Window) -eq 1)
 
-Aupa | ForEach-Object { $_.CloseMainWindow() | Out-Null }; Start-Sleep 3
+# What Alt+F4 and the taskbar send: WM_SYSCOMMAND with SC_CLOSE. A plain WM_CLOSE
+# comes from installers, and then the app does quit.
+Aupa | ForEach-Object { [Native.User32]::PostMessage($_.MainWindowHandle, 0x112, [IntPtr]0xF060, [IntPtr]0) | Out-Null }; Start-Sleep 3
 Picture 'closed'
 Check 'keeps running after closing the window' ((Aupa).Count -eq 1)
 Check 'has no window after closing it' ((Window) -eq 0)
+Start-Process $app; Start-Sleep 5
+Check 'opens again after closing it' ((Window) -eq 1)
 
 Start-Process "$env:LOCALAPPDATA\Programs\Aupa\unins000.exe" '/VERYSILENT /SUPPRESSMSGBOXES' -Wait; Start-Sleep 5
 Check 'uninstalls' (-not (Test-Path $app))

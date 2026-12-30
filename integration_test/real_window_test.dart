@@ -156,7 +156,8 @@ void main() {
     await settle();
     await shot('6_break');
     expect(find.byType(BreakScreen), findsOneWidget);
-    expect(window.bounds.toRect().width, greaterThan(mainBounds.width));
+    // On a small display the main window is already as wide as the screen.
+    expect(window.bounds.toRect().height, greaterThan(mainBounds.height));
     await settle(24000);
     expect(container.read(summaryProvider).count(ReminderKind.eyes), 1);
     expect(container.read(shellProvider), Surface.main);
